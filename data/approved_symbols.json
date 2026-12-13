@@ -1,0 +1,38 @@
+[
+  {
+    "symbol": "ETHUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "BTCUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "SOLUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "XRPUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "DOGEUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "LTCUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "AAVEUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "BNBUSD",
+    "mode": "AUTO-TRADE"
+  },
+  {
+    "symbol": "XAUTUSD",
+    "mode": "AUTO-TRADE"
+  }
+]

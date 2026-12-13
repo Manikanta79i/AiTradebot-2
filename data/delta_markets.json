@@ -1,0 +1,2018 @@
+[
+  {
+    "symbol": "BTCUSD",
+    "product_id": 27,
+    "max_leverage": "200.000000000000000000",
+    "tick_size": "0.5",
+    "contract_value": "0.001",
+    "24h_volume_usd": 1076037032.75
+  },
+  {
+    "symbol": "ETHUSD",
+    "product_id": 3136,
+    "max_leverage": "200.000000000000000000",
+    "tick_size": "0.05",
+    "contract_value": "0.01",
+    "24h_volume_usd": 351057946.4
+  },
+  {
+    "symbol": "SOLUSD",
+    "product_id": 14823,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 61262817.55
+  },
+  {
+    "symbol": "EDENUSD",
+    "product_id": 97412,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 32971475.44
+  },
+  {
+    "symbol": "XAUTUSD",
+    "product_id": 131253,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.001",
+    "24h_volume_usd": 24553982.72
+  },
+  {
+    "symbol": "RIVERUSD",
+    "product_id": 115664,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 24360187.35
+  },
+  {
+    "symbol": "EVAAUSD",
+    "product_id": 98745,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 22514734.16
+  },
+  {
+    "symbol": "BTWUSD",
+    "product_id": 156082,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 15281026.09
+  },
+  {
+    "symbol": "TNSRUSD",
+    "product_id": 110377,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 7347947.2
+  },
+  {
+    "symbol": "GIGGLEUSD",
+    "product_id": 106187,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 5992780.42
+  },
+  {
+    "symbol": "INITUSD",
+    "product_id": 74310,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 5868485.46
+  },
+  {
+    "symbol": "ZECUSD",
+    "product_id": 98573,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 5276545.02
+  },
+  {
+    "symbol": "XRPUSD",
+    "product_id": 14969,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 4401845.65
+  },
+  {
+    "symbol": "ARIAUSD",
+    "product_id": 130967,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 4239324.86
+  },
+  {
+    "symbol": "PAXGUSD",
+    "product_id": 123006,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.001",
+    "24h_volume_usd": 4224046.52
+  },
+  {
+    "symbol": "SKYAIUSD",
+    "product_id": 133426,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 4117729.73
+  },
+  {
+    "symbol": "AAVEUSD",
+    "product_id": 19299,
+    "max_leverage": "50.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 3798378.74
+  },
+  {
+    "symbol": "PIEVERSEUSD",
+    "product_id": 131978,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 2897710.46
+  },
+  {
+    "symbol": "BLESSUSD",
+    "product_id": 98746,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 2726280.34
+  },
+  {
+    "symbol": "SILVERUSD",
+    "product_id": 170344,
+    "max_leverage": "50.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 2556687.2
+  },
+  {
+    "symbol": "AKEUSD",
+    "product_id": 143333,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0000001",
+    "contract_value": "10000",
+    "24h_volume_usd": 2353200.67
+  },
+  {
+    "symbol": "LTCUSD",
+    "product_id": 15040,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 2303948.65
+  },
+  {
+    "symbol": "SLVONUSD",
+    "product_id": 124058,
+    "max_leverage": "50.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 1999469.56
+  },
+  {
+    "symbol": "UNIUSD",
+    "product_id": 15303,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 1765588.96
+  },
+  {
+    "symbol": "DOGEUSD",
+    "product_id": 14745,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 1487014.99
+  },
+  {
+    "symbol": "ETCUSD",
+    "product_id": 19615,
+    "max_leverage": "50.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 1437412.13
+  },
+  {
+    "symbol": "ALLOUSD",
+    "product_id": 138100,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "100",
+    "24h_volume_usd": 1415539.29
+  },
+  {
+    "symbol": "MONUSD",
+    "product_id": 110375,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 1385705.92
+  },
+  {
+    "symbol": "BNBUSD",
+    "product_id": 15042,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 1201919.59
+  },
+  {
+    "symbol": "SNDKBUSD",
+    "product_id": 141835,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 1113480.33
+  },
+  {
+    "symbol": "QNTUSD",
+    "product_id": 156086,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 1066472.82
+  },
+  {
+    "symbol": "KITEUSD",
+    "product_id": 106190,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 906704.56
+  },
+  {
+    "symbol": "AVAXUSD",
+    "product_id": 14830,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 834885.07
+  },
+  {
+    "symbol": "LINKUSD",
+    "product_id": 15041,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 807064.27
+  },
+  {
+    "symbol": "GOATUSD",
+    "product_id": 47612,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 782291.68
+  },
+  {
+    "symbol": "SOLVUSD",
+    "product_id": 58205,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 781308.86
+  },
+  {
+    "symbol": "LITUSD",
+    "product_id": 115663,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 674123.18
+  },
+  {
+    "symbol": "XMRUSD",
+    "product_id": 116937,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 594357.44
+  },
+  {
+    "symbol": "VVVUSD",
+    "product_id": 59172,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 561158.3
+  },
+  {
+    "symbol": "ACTUSD",
+    "product_id": 45539,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 555439.04
+  },
+  {
+    "symbol": "NVDABUSD",
+    "product_id": 164700,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 487634.02
+  },
+  {
+    "symbol": "HYPEUSD",
+    "product_id": 78841,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 457821.82
+  },
+  {
+    "symbol": "AVGOBUSD",
+    "product_id": 158124,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 423780.52
+  },
+  {
+    "symbol": "ANTBUSD",
+    "product_id": 165399,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 399011.0
+  },
+  {
+    "symbol": "BCHUSD",
+    "product_id": 15001,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 397297.85
+  },
+  {
+    "symbol": "MUBUSD",
+    "product_id": 141834,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 379388.1
+  },
+  {
+    "symbol": "STRKUSD",
+    "product_id": 106188,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 328294.71
+  },
+  {
+    "symbol": "SOXLBUSD",
+    "product_id": 141832,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 306629.39
+  },
+  {
+    "symbol": "HUSD",
+    "product_id": 84926,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 289207.96
+  },
+  {
+    "symbol": "DOODUSD",
+    "product_id": 159823,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10000",
+    "24h_volume_usd": 287736.64
+  },
+  {
+    "symbol": "COAIUSD",
+    "product_id": 98572,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 249047.32
+  },
+  {
+    "symbol": "CAPUSD",
+    "product_id": 157348,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 242852.64
+  },
+  {
+    "symbol": "XPLUSD",
+    "product_id": 96874,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 215990.54
+  },
+  {
+    "symbol": "PARTIUSD",
+    "product_id": 110379,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 215044.54
+  },
+  {
+    "symbol": "AVAAIUSD",
+    "product_id": 58212,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 207592.89
+  },
+  {
+    "symbol": "DOTUSD",
+    "product_id": 15304,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 204114.36
+  },
+  {
+    "symbol": "OILUSD",
+    "product_id": 155925,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 201324.93
+  },
+  {
+    "symbol": "GRIFFAINUSD",
+    "product_id": 57815,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 190982.63
+  },
+  {
+    "symbol": "ARKUSD",
+    "product_id": 156085,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 190662.71
+  },
+  {
+    "symbol": "QQQBUSD",
+    "product_id": 164701,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 188132.98
+  },
+  {
+    "symbol": "MUBARAKUSD",
+    "product_id": 68176,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 181332.04
+  },
+  {
+    "symbol": "ADAUSD",
+    "product_id": 16614,
+    "max_leverage": "100.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 179546.84
+  },
+  {
+    "symbol": "RAVEUSD",
+    "product_id": 130964,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 174545.28
+  },
+  {
+    "symbol": "FFUSD",
+    "product_id": 97411,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 166749.35
+  },
+  {
+    "symbol": "NEARUSD",
+    "product_id": 16615,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 166292.51
+  },
+  {
+    "symbol": "INJUSD",
+    "product_id": 16622,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 165015.48
+  },
+  {
+    "symbol": "JUPUSD",
+    "product_id": 57814,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 156940.46
+  },
+  {
+    "symbol": "MSTRBUSD",
+    "product_id": 141833,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 153243.18
+  },
+  {
+    "symbol": "KORUBUSD",
+    "product_id": 158127,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "1",
+    "24h_volume_usd": 150254.63
+  },
+  {
+    "symbol": "SNXXBUSD",
+    "product_id": 160639,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 148559.47
+  },
+  {
+    "symbol": "PIUSD",
+    "product_id": 62733,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 148408.86
+  },
+  {
+    "symbol": "LABUSD",
+    "product_id": 133427,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 147723.4
+  },
+  {
+    "symbol": "MUUBUSD",
+    "product_id": 160638,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 141793.77
+  },
+  {
+    "symbol": "PUMPUSD",
+    "product_id": 84923,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 139892.43
+  },
+  {
+    "symbol": "METABUSD",
+    "product_id": 164707,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 137880.31
+  },
+  {
+    "symbol": "NOTUSD",
+    "product_id": 23234,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0000001",
+    "contract_value": "100",
+    "24h_volume_usd": 124558.97
+  },
+  {
+    "symbol": "FILUSD",
+    "product_id": 19617,
+    "max_leverage": "50.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 114456.0
+  },
+  {
+    "symbol": "AINUSD",
+    "product_id": 84928,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 114343.58
+  },
+  {
+    "symbol": "FARTCOINUSD",
+    "product_id": 54902,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 114259.53
+  },
+  {
+    "symbol": "TAOUSD",
+    "product_id": 26540,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 112439.8
+  },
+  {
+    "symbol": "BEATUSD",
+    "product_id": 115662,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 108108.76
+  },
+  {
+    "symbol": "VELVETUSD",
+    "product_id": 138890,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 103797.09
+  },
+  {
+    "symbol": "1000PEPEUSD",
+    "product_id": 114716,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 100201.69
+  },
+  {
+    "symbol": "ENAUSD",
+    "product_id": 19302,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 97813.63
+  },
+  {
+    "symbol": "TSLABUSD",
+    "product_id": 164702,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 97053.3
+  },
+  {
+    "symbol": "SUIUSD",
+    "product_id": 17328,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 92745.68
+  },
+  {
+    "symbol": "SPCXBUSD",
+    "product_id": 164703,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 85555.8
+  },
+  {
+    "symbol": "MOVRUSD",
+    "product_id": 156084,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 82269.06
+  },
+  {
+    "symbol": "GOOGLBUSD",
+    "product_id": 164699,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 78683.21
+  },
+  {
+    "symbol": "ORCLBUSD",
+    "product_id": 158123,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 76816.14
+  },
+  {
+    "symbol": "JCTUSD",
+    "product_id": 159821,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 74759.7
+  },
+  {
+    "symbol": "BLURUSD",
+    "product_id": 27911,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 69438.67
+  },
+  {
+    "symbol": "MUSD",
+    "product_id": 84925,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 68915.01
+  },
+  {
+    "symbol": "INTCBUSD",
+    "product_id": 141962,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 67184.13
+  },
+  {
+    "symbol": "TQQQBUSD",
+    "product_id": 160637,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 66796.86
+  },
+  {
+    "symbol": "MMTUSD",
+    "product_id": 106189,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 63720.62
+  },
+  {
+    "symbol": "SONICUSD",
+    "product_id": 55659,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 63549.21
+  },
+  {
+    "symbol": "TRXUSD",
+    "product_id": 20193,
+    "max_leverage": "50.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 60981.16
+  },
+  {
+    "symbol": "SWARMSUSD",
+    "product_id": 57813,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 59379.89
+  },
+  {
+    "symbol": "LISTAUSD",
+    "product_id": 26539,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 56515.96
+  },
+  {
+    "symbol": "PIPPINUSD",
+    "product_id": 110376,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 51865.4
+  },
+  {
+    "symbol": "SAGAUSD",
+    "product_id": 40004,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 50891.12
+  },
+  {
+    "symbol": "NBISBUSD",
+    "product_id": 142508,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 48706.02
+  },
+  {
+    "symbol": "CROSSUSD",
+    "product_id": 84924,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 48622.62
+  },
+  {
+    "symbol": "AIOTUSD",
+    "product_id": 130965,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 46144.08
+  },
+  {
+    "symbol": "BILLUSD",
+    "product_id": 134559,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 45713.94
+  },
+  {
+    "symbol": "COHRBUSD",
+    "product_id": 160640,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 45211.23
+  },
+  {
+    "symbol": "COINBUSD",
+    "product_id": 164709,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 44724.17
+  },
+  {
+    "symbol": "TRUMPUSD",
+    "product_id": 57227,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 44644.49
+  },
+  {
+    "symbol": "POPCATUSD",
+    "product_id": 45540,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 44104.12
+  },
+  {
+    "symbol": "DASHUSD",
+    "product_id": 116938,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 41895.28
+  },
+  {
+    "symbol": "DEEPUSD",
+    "product_id": 74311,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 41376.32
+  },
+  {
+    "symbol": "ORDIUSD",
+    "product_id": 18287,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 41038.86
+  },
+  {
+    "symbol": "MVLLBUSD",
+    "product_id": 160641,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 38952.8
+  },
+  {
+    "symbol": "ARCUSD",
+    "product_id": 58223,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 38901.44
+  },
+  {
+    "symbol": "JTOUSD",
+    "product_id": 19298,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 35891.32
+  },
+  {
+    "symbol": "STBLUSD",
+    "product_id": 97416,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 35058.34
+  },
+  {
+    "symbol": "DOGSUSD",
+    "product_id": 50122,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 33099.07
+  },
+  {
+    "symbol": "MEMEUSD",
+    "product_id": 18286,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0000001",
+    "contract_value": "100",
+    "24h_volume_usd": 32836.87
+  },
+  {
+    "symbol": "1000SHIBUSD",
+    "product_id": 114715,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 30688.2
+  },
+  {
+    "symbol": "SPYBUSD",
+    "product_id": 164706,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 30404.69
+  },
+  {
+    "symbol": "TACUSD",
+    "product_id": 141648,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 30033.59
+  },
+  {
+    "symbol": "HANAUSD",
+    "product_id": 98744,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 29204.91
+  },
+  {
+    "symbol": "PROVEUSD",
+    "product_id": 89751,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 29196.4
+  },
+  {
+    "symbol": "ONDOUSD",
+    "product_id": 19300,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 28983.62
+  },
+  {
+    "symbol": "BMTUSD",
+    "product_id": 68175,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 28754.93
+  },
+  {
+    "symbol": "NMRUSD",
+    "product_id": 157346,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 28734.06
+  },
+  {
+    "symbol": "ARBUSD",
+    "product_id": 17331,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 28153.67
+  },
+  {
+    "symbol": "CHIPUSD",
+    "product_id": 131977,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 26667.07
+  },
+  {
+    "symbol": "MOVEUSD",
+    "product_id": 55652,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 26535.89
+  },
+  {
+    "symbol": "IOUSD",
+    "product_id": 26458,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 26440.82
+  },
+  {
+    "symbol": "SEIUSD",
+    "product_id": 17329,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 25878.2
+  },
+  {
+    "symbol": "BUSD",
+    "product_id": 133436,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "100",
+    "24h_volume_usd": 25710.77
+  },
+  {
+    "symbol": "ETHFIUSD",
+    "product_id": 23233,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 24934.81
+  },
+  {
+    "symbol": "GALAUSD",
+    "product_id": 27912,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 23323.5
+  },
+  {
+    "symbol": "STXUSD",
+    "product_id": 20195,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 23032.4
+  },
+  {
+    "symbol": "XLMUSD",
+    "product_id": 47598,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 22846.51
+  },
+  {
+    "symbol": "ESPORTSUSD",
+    "product_id": 143335,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 22521.33
+  },
+  {
+    "symbol": "DELLBUSD",
+    "product_id": 160635,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 22443.1
+  },
+  {
+    "symbol": "LITEBUSD",
+    "product_id": 142507,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 21709.57
+  },
+  {
+    "symbol": "ZROUSD",
+    "product_id": 26457,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 21585.67
+  },
+  {
+    "symbol": "WLFIUSD",
+    "product_id": 93179,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 20821.5
+  },
+  {
+    "symbol": "AIOUSD",
+    "product_id": 89754,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 20769.41
+  },
+  {
+    "symbol": "TSTUSD",
+    "product_id": 62644,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 20748.26
+  },
+  {
+    "symbol": "EWYBUSD",
+    "product_id": 141963,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 20715.53
+  },
+  {
+    "symbol": "WLDUSD",
+    "product_id": 17326,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 20406.28
+  },
+  {
+    "symbol": "CAKEUSD",
+    "product_id": 62642,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 20259.84
+  },
+  {
+    "symbol": "MEUSD",
+    "product_id": 78844,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 19574.86
+  },
+  {
+    "symbol": "MELANIAUSD",
+    "product_id": 57812,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 19278.86
+  },
+  {
+    "symbol": "HIVEUSD",
+    "product_id": 55660,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 19033.3
+  },
+  {
+    "symbol": "TIAUSD",
+    "product_id": 17330,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 18893.34
+  },
+  {
+    "symbol": "BRUSD",
+    "product_id": 157349,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 18419.58
+  },
+  {
+    "symbol": "VANAUSD",
+    "product_id": 58204,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 18039.46
+  },
+  {
+    "symbol": "ZENUSD",
+    "product_id": 106191,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 17732.06
+  },
+  {
+    "symbol": "BMNRBUSD",
+    "product_id": 160634,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 15513.62
+  },
+  {
+    "symbol": "LDOUSD",
+    "product_id": 19616,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 15488.5
+  },
+  {
+    "symbol": "BANKUSD",
+    "product_id": 143332,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 15254.83
+  },
+  {
+    "symbol": "APTUSD",
+    "product_id": 20196,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 14668.61
+  },
+  {
+    "symbol": "RLCUSD",
+    "product_id": 157350,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 14642.59
+  },
+  {
+    "symbol": "SIRENUSD",
+    "product_id": 130966,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 14625.29
+  },
+  {
+    "symbol": "CRWVBUSD",
+    "product_id": 160633,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 14550.05
+  },
+  {
+    "symbol": "SKLUSD",
+    "product_id": 89749,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 14526.89
+  },
+  {
+    "symbol": "PENDLEUSD",
+    "product_id": 19301,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 14251.85
+  },
+  {
+    "symbol": "AMDBUSD",
+    "product_id": 141960,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 14201.93
+  },
+  {
+    "symbol": "SAHARAUSD",
+    "product_id": 84927,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 12298.26
+  },
+  {
+    "symbol": "RAREUSD",
+    "product_id": 67710,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 11903.2
+  },
+  {
+    "symbol": "USUALUSD",
+    "product_id": 54904,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 11725.2
+  },
+  {
+    "symbol": "ZKUSD",
+    "product_id": 26459,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 11704.27
+  },
+  {
+    "symbol": "POLUSD",
+    "product_id": 39943,
+    "max_leverage": "50.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 11549.97
+  },
+  {
+    "symbol": "SOPHUSD",
+    "product_id": 78843,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 11509.67
+  },
+  {
+    "symbol": "LIGHTUSD",
+    "product_id": 115665,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 11246.47
+  },
+  {
+    "symbol": "OPNUSD",
+    "product_id": 138099,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 11185.23
+  },
+  {
+    "symbol": "MRNABUSD",
+    "product_id": 158122,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 11121.56
+  },
+  {
+    "symbol": "AIGENSYNUSD",
+    "product_id": 134560,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 11097.73
+  },
+  {
+    "symbol": "HOODBUSD",
+    "product_id": 142750,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 11074.74
+  },
+  {
+    "symbol": "VIRTUALUSD",
+    "product_id": 54903,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 10613.05
+  },
+  {
+    "symbol": "MSFTBUSD",
+    "product_id": 158126,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 10480.05
+  },
+  {
+    "symbol": "WDCBUSD",
+    "product_id": 141961,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 10186.13
+  },
+  {
+    "symbol": "CRCLBUSD",
+    "product_id": 164705,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 10006.62
+  },
+  {
+    "symbol": "CBRSBUSD",
+    "product_id": 141959,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 9868.49
+  },
+  {
+    "symbol": "TSMBUSD",
+    "product_id": 142748,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 9846.39
+  },
+  {
+    "symbol": "WIFUSD",
+    "product_id": 15367,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 9161.44
+  },
+  {
+    "symbol": "PENGUUSD",
+    "product_id": 55651,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 8698.22
+  },
+  {
+    "symbol": "AUCTIONUSD",
+    "product_id": 67708,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 8529.89
+  },
+  {
+    "symbol": "AIXBTUSD",
+    "product_id": 54906,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 7973.5
+  },
+  {
+    "symbol": "AAPLBUSD",
+    "product_id": 164708,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 7739.72
+  },
+  {
+    "symbol": "TRBUSD",
+    "product_id": 19614,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 7536.15
+  },
+  {
+    "symbol": "HBARUSD",
+    "product_id": 18288,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 7280.84
+  },
+  {
+    "symbol": "1MBABYDOGEUSD",
+    "product_id": 50353,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0000001",
+    "contract_value": "100",
+    "24h_volume_usd": 6759.68
+  },
+  {
+    "symbol": "BERAUSD",
+    "product_id": 61134,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 6693.63
+  },
+  {
+    "symbol": "AMZNBUSD",
+    "product_id": 164704,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 6453.12
+  },
+  {
+    "symbol": "REDUSD",
+    "product_id": 67709,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 6422.18
+  },
+  {
+    "symbol": "SOONUSD",
+    "product_id": 156083,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 6415.23
+  },
+  {
+    "symbol": "API3USD",
+    "product_id": 68177,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 6343.44
+  },
+  {
+    "symbol": "ASTERUSD",
+    "product_id": 96160,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 5941.73
+  },
+  {
+    "symbol": "ARMBUSD",
+    "product_id": 142752,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 5803.99
+  },
+  {
+    "symbol": "RUNEUSD",
+    "product_id": 21522,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 5640.27
+  },
+  {
+    "symbol": "1000SATSUSD",
+    "product_id": 50354,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 5511.29
+  },
+  {
+    "symbol": "ORDERUSD",
+    "product_id": 97415,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 5418.15
+  },
+  {
+    "symbol": "ALTUSD",
+    "product_id": 20194,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 5383.1
+  },
+  {
+    "symbol": "NEIROUSD",
+    "product_id": 40003,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 5323.52
+  },
+  {
+    "symbol": "GTCUSD",
+    "product_id": 157347,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 5138.13
+  },
+  {
+    "symbol": "MRVLBUSD",
+    "product_id": 142749,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 5037.69
+  },
+  {
+    "symbol": "XANUSD",
+    "product_id": 97414,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 5022.07
+  },
+  {
+    "symbol": "DYDXUSD",
+    "product_id": 21526,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 5002.28
+  },
+  {
+    "symbol": "SKHYBUSD",
+    "product_id": 142509,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 4956.4
+  },
+  {
+    "symbol": "BBUSD",
+    "product_id": 23235,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 4935.91
+  },
+  {
+    "symbol": "DUSKUSD",
+    "product_id": 117628,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 4931.83
+  },
+  {
+    "symbol": "IRYSUSD",
+    "product_id": 159822,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 4875.21
+  },
+  {
+    "symbol": "AAOIBUSD",
+    "product_id": 158125,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 4770.47
+  },
+  {
+    "symbol": "EIGENUSD",
+    "product_id": 39942,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 4560.68
+  },
+  {
+    "symbol": "MASKUSD",
+    "product_id": 78842,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 4467.82
+  },
+  {
+    "symbol": "BEBUSD",
+    "product_id": 160636,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.01",
+    "24h_volume_usd": 4424.14
+  },
+  {
+    "symbol": "SUNUSD",
+    "product_id": 49178,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 4391.87
+  },
+  {
+    "symbol": "SUSHIUSD",
+    "product_id": 21525,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 4314.87
+  },
+  {
+    "symbol": "GLMUSD",
+    "product_id": 62645,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 4121.11
+  },
+  {
+    "symbol": "PLTRBUSD",
+    "product_id": 142506,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 4065.72
+  },
+  {
+    "symbol": "BASEDUSD",
+    "product_id": 131252,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 3949.11
+  },
+  {
+    "symbol": "ZORAUSD",
+    "product_id": 89753,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 3886.95
+  },
+  {
+    "symbol": "DRAMBUSD",
+    "product_id": 141831,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 3855.51
+  },
+  {
+    "symbol": "FRAXUSD",
+    "product_id": 117583,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 3527.14
+  },
+  {
+    "symbol": "TLMUSD",
+    "product_id": 143336,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10000",
+    "24h_volume_usd": 3485.44
+  },
+  {
+    "symbol": "LAYERUSD",
+    "product_id": 67711,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 3338.59
+  },
+  {
+    "symbol": "IOSTUSD",
+    "product_id": 159824,
+    "max_leverage": "10.000000000000000000",
+    "tick_size": "0.0000001",
+    "contract_value": "10000",
+    "24h_volume_usd": 3266.45
+  },
+  {
+    "symbol": "MOODENGUSD",
+    "product_id": 49179,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 3098.18
+  },
+  {
+    "symbol": "INUSD",
+    "product_id": 141649,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 3076.02
+  },
+  {
+    "symbol": "GRAMUSD",
+    "product_id": 141650,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "10",
+    "24h_volume_usd": 3026.88
+  },
+  {
+    "symbol": "SPXUSD",
+    "product_id": 55661,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "10",
+    "24h_volume_usd": 2898.55
+  },
+  {
+    "symbol": "SIGNUSD",
+    "product_id": 74313,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 2771.31
+  },
+  {
+    "symbol": "ARUSD",
+    "product_id": 21523,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "1",
+    "24h_volume_usd": 2697.38
+  },
+  {
+    "symbol": "BABABUSD",
+    "product_id": 142751,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 2439.02
+  },
+  {
+    "symbol": "KAITOUSD",
+    "product_id": 62784,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 2355.88
+  },
+  {
+    "symbol": "RKLBBUSD",
+    "product_id": 142753,
+    "max_leverage": "25.000000000000000000",
+    "tick_size": "0.01",
+    "contract_value": "0.1",
+    "24h_volume_usd": 2298.61
+  },
+  {
+    "symbol": "TOWNSUSD",
+    "product_id": 89752,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 2263.14
+  },
+  {
+    "symbol": "COOKIEUSD",
+    "product_id": 58203,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 2010.09
+  },
+  {
+    "symbol": "PNUTUSD",
+    "product_id": 45538,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 1967.39
+  },
+  {
+    "symbol": "OPUSD",
+    "product_id": 19618,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 1851.93
+  },
+  {
+    "symbol": "WCTUSD",
+    "product_id": 74314,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 1726.67
+  },
+  {
+    "symbol": "RSRUSD",
+    "product_id": 49168,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 1722.59
+  },
+  {
+    "symbol": "SUSD",
+    "product_id": 58202,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 1692.61
+  },
+  {
+    "symbol": "MANAUSD",
+    "product_id": 47596,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.0001",
+    "contract_value": "1",
+    "24h_volume_usd": 1652.58
+  },
+  {
+    "symbol": "MANTAUSD",
+    "product_id": 27913,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 1478.39
+  },
+  {
+    "symbol": "XAIUSD",
+    "product_id": 20197,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "10",
+    "24h_volume_usd": 1381.09
+  },
+  {
+    "symbol": "ENJUSD",
+    "product_id": 131254,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 1344.25
+  },
+  {
+    "symbol": "BIOUSD",
+    "product_id": 55653,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "10",
+    "24h_volume_usd": 1339.03
+  },
+  {
+    "symbol": "1000FLOKIUSD",
+    "product_id": 114717,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "100",
+    "24h_volume_usd": 1278.09
+  },
+  {
+    "symbol": "KSMUSD",
+    "product_id": 47611,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "0.1",
+    "24h_volume_usd": 1216.03
+  },
+  {
+    "symbol": "1000BONKUSD",
+    "product_id": 114718,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "1000",
+    "24h_volume_usd": 1004.79
+  },
+  {
+    "symbol": "JASMYUSD",
+    "product_id": 50123,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 749.6
+  },
+  {
+    "symbol": "PEOPLEUSD",
+    "product_id": 23232,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.000001",
+    "contract_value": "100",
+    "24h_volume_usd": 689.85
+  },
+  {
+    "symbol": "IOTAUSD",
+    "product_id": 49170,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.00001",
+    "contract_value": "1",
+    "24h_volume_usd": 680.85
+  },
+  {
+    "symbol": "AXSUSD",
+    "product_id": 117629,
+    "max_leverage": "20.000000000000000000",
+    "tick_size": "0.001",
+    "contract_value": "10",
+    "24h_volume_usd": 605.51
+  }
+]

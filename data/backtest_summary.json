@@ -1,0 +1,194 @@
+{
+  "in_sample_2022_2024": {
+    "total_trades": 218,
+    "win_rate_pct": 39.45,
+    "profit_factor": 1.67,
+    "max_drawdown_pct": 9.16,
+    "net_return_pct": 72.02,
+    "final_equity": 17201.91
+  },
+  "out_of_sample_2025_2026": {
+    "total_trades": 142,
+    "win_rate_pct": 36.62,
+    "profit_factor": 1.58,
+    "max_drawdown_pct": 13.54,
+    "net_return_pct": 41.44,
+    "final_equity": 14143.69
+  },
+  "portfolio": {
+    "in_sample_2022_2024": {
+      "total_trades": 218,
+      "win_rate_pct": 39.45,
+      "profit_factor": 1.67,
+      "max_drawdown_pct": 9.16,
+      "net_return_pct": 72.02,
+      "final_equity": 17201.91
+    },
+    "out_of_sample_2025_2026": {
+      "total_trades": 142,
+      "win_rate_pct": 36.62,
+      "profit_factor": 1.58,
+      "max_drawdown_pct": 13.54,
+      "net_return_pct": 41.44,
+      "final_equity": 14143.69
+    }
+  },
+  "approved_symbols": [
+    "ETHUSD",
+    "BTCUSD"
+  ],
+  "symbols": {
+    "BTCUSD": {
+      "preset": "major_trend",
+      "in_sample_2022_2024": {
+        "total_trades": 88,
+        "win_rate_pct": 35.23,
+        "profit_factor": 1.85,
+        "max_drawdown_pct": 10.25,
+        "net_return_pct": 39.04,
+        "final_equity": 13903.68
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 66,
+        "win_rate_pct": 34.85,
+        "profit_factor": 1.5,
+        "max_drawdown_pct": 6.65,
+        "net_return_pct": 16.32,
+        "final_equity": 11632.36
+      }
+    },
+    "ETHUSD": {
+      "preset": "major_trend",
+      "in_sample_2022_2024": {
+        "total_trades": 95,
+        "win_rate_pct": 37.89,
+        "profit_factor": 1.56,
+        "max_drawdown_pct": 5.15,
+        "net_return_pct": 27.03,
+        "final_equity": 12703.2
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 54,
+        "win_rate_pct": 44.44,
+        "profit_factor": 1.86,
+        "max_drawdown_pct": 7.95,
+        "net_return_pct": 22.41,
+        "final_equity": 12240.52
+      }
+    },
+    "SOLUSD": {
+      "preset": "major_trend",
+      "in_sample_2022_2024": {
+        "total_trades": 103,
+        "win_rate_pct": 40.78,
+        "profit_factor": 1.36,
+        "max_drawdown_pct": 7.66,
+        "net_return_pct": 16.64,
+        "final_equity": 11664.38
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 64,
+        "win_rate_pct": 37.5,
+        "profit_factor": 1.35,
+        "max_drawdown_pct": 6.25,
+        "net_return_pct": 11.31,
+        "final_equity": 11130.99
+      }
+    },
+    "XRPUSD": {
+      "preset": "major_trend",
+      "in_sample_2022_2024": {
+        "total_trades": 85,
+        "win_rate_pct": 36.47,
+        "profit_factor": 1.18,
+        "max_drawdown_pct": 10.52,
+        "net_return_pct": 7.23,
+        "final_equity": 10722.73
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 64,
+        "win_rate_pct": 37.5,
+        "profit_factor": 1.46,
+        "max_drawdown_pct": 9.5,
+        "net_return_pct": 16.47,
+        "final_equity": 11646.9
+      }
+    },
+    "LTCUSD": {
+      "preset": "standard",
+      "in_sample_2022_2024": {
+        "total_trades": 128,
+        "win_rate_pct": 28.91,
+        "profit_factor": 0.76,
+        "max_drawdown_pct": 14.57,
+        "net_return_pct": -12.13,
+        "final_equity": 8787.03
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 80,
+        "win_rate_pct": 38.75,
+        "profit_factor": 1.15,
+        "max_drawdown_pct": 11.28,
+        "net_return_pct": 4.11,
+        "final_equity": 10410.55
+      }
+    },
+    "AAVEUSD": {
+      "preset": "standard",
+      "in_sample_2022_2024": {
+        "total_trades": 128,
+        "win_rate_pct": 39.84,
+        "profit_factor": 1.22,
+        "max_drawdown_pct": 10.94,
+        "net_return_pct": 10.38,
+        "final_equity": 11038.44
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 86,
+        "win_rate_pct": 33.72,
+        "profit_factor": 0.99,
+        "max_drawdown_pct": 11.28,
+        "net_return_pct": -0.46,
+        "final_equity": 9953.87
+      }
+    },
+    "DOGEUSD": {
+      "preset": "major_trend",
+      "in_sample_2022_2024": {
+        "total_trades": 102,
+        "win_rate_pct": 34.31,
+        "profit_factor": 0.66,
+        "max_drawdown_pct": 15.64,
+        "net_return_pct": -14.51,
+        "final_equity": 8549.36
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 61,
+        "win_rate_pct": 40.98,
+        "profit_factor": 1.54,
+        "max_drawdown_pct": 8.18,
+        "net_return_pct": 15.86,
+        "final_equity": 11585.76
+      }
+    },
+    "BNBUSD": {
+      "preset": "major_trend",
+      "in_sample_2022_2024": {
+        "total_trades": 91,
+        "win_rate_pct": 35.16,
+        "profit_factor": 1.01,
+        "max_drawdown_pct": 6.94,
+        "net_return_pct": 0.47,
+        "final_equity": 10046.84
+      },
+      "out_of_sample_2025_2026": {
+        "total_trades": 57,
+        "win_rate_pct": 36.84,
+        "profit_factor": 1.44,
+        "max_drawdown_pct": 8.41,
+        "net_return_pct": 12.11,
+        "final_equity": 11211.33
+      }
+    }
+  }
+}
